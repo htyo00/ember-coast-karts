@@ -1,0 +1,6 @@
+out/
+out2/
+output/
+node_modules/
+*.log
+.DS_Store

@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #160b2e; }
+body {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #fff7e6;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #2a1454; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 3px rgba(255, 183, 71, .35);
+}
+#hint {
+  padding: 8px 4px 0; text-align: center; font-size: 14px; letter-spacing: .04em;
+  color: #ffd9a0; opacity: .85;
+}
